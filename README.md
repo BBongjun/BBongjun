@@ -1,6 +1,8 @@
-👋 안녕하세요, 최봉준입니다 
-🎓 M.S. in Data Science @ SeoulTech
+### 👋 안녕하세요, 최봉준입니다
+
+🎓 **M.S. in Data Science** @ SeoulTech  
 🚀 Focused on explainable unsupervised time-series anomaly detection, failure prediction under noisy labels, and constraint-aware real-world AI.
+
 ---
 
 #### 🔬 Publications & Theses
