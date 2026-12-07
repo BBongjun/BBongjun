@@ -26,7 +26,7 @@
 * **제4회 K-인공지능 제조데이터 분석 경진대회 (KAMP)**  
   * 주조 공정 데이터의 분포 변화에 대응하기 위해 D3 기반 Concept Drift 탐지와 Online/Active Learning을 결합한 실시간 불량 탐지 파이프라인 구축 (`F1-score: 0.33 → 0.78`)
 
-#### 🛠 Tech Stack & Certifications
+#### 🛠 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -35,7 +35,10 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-* **Certifications:** SQLD (SQL 개발자) · ADsP (데이터분석 준전문가) · OPIc (Intermediate High)
+#### 📜 Certifications
+- **SQLD** (SQL 개발자)
+- **ADsP** (데이터분석 준전문가)
+- **OPIc** (Intermediate High)
 
 #### 📫 Contact
 * **Email:** choibongjuu@gmail.com
